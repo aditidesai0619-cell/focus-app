@@ -1,4 +1,4 @@
-# 📒 notebook
+# 📒 focus app
 
 a cozy personal productivity workspace — tasks, notes, and schedule in one place.
 
